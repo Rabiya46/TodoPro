@@ -1,7 +1,6 @@
 import "./App.css";
+import TodoApp from "./components/TodoApp";
 
-const App = () => {
-  return <h1>App</h1>;
-};
+const App = () => <TodoApp />;
 
 export default App;
